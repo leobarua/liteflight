@@ -712,7 +712,7 @@ footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line
       </ol>
     </div>
     <p id="draw-trace"><b>Trace with your finger.</b> Tap <b>Draw</b>, then run one finger around the field's edge without lifting it. When you let go, the outline closes and becomes corners you can fix as below. Too short a trace, or one that crosses itself, is refused with a message; just try again. Draw works the same way in <b>Circle</b>, and in <b>Corridor</b>, where you trace along the road or canal.</p>
-    <p><b>Fix the shape.</b> Tap a corner to select it: it turns orange, lifts off the map with a shadow and pulses slowly. Then tap where it should go, and it glides there. Tap a purple midpoint to add a corner there. A move that would make the outline cross itself is refused with a message. If an outline already crosses itself (an imported one, for example), the banner says so until you move a corner to untangle it.</p>
+    <p><b>Fix the shape.</b> Tap a corner to select it: it turns orange, lifts off the map with a shadow and pulses slowly. Then tap where it should go, and it glides there. Tap a purple midpoint to add a corner there; tap the new corner again to select it. A move that would make the outline cross itself is refused with a message. If an outline already crosses itself (an imported one, for example), the banner says so until you move a corner to untangle it.</p>
     <div class="fig wide">
       <figure class="shot"><img src="img/sel_vertex.webp" width="1920" height="1100" loading="lazy" alt="A six-corner boundary with one corner selected in orange."></figure>
       <ol class="legend">
@@ -765,7 +765,7 @@ footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line
       <figure class="shot"><img width="690" height="1040" src="img/panel_circle.webp" loading="lazy" alt="Circle settings: auto camera angle, radius, overlap and waypoints per circle."></figure>
     </div>
     <ol class="legend">
-      <li><span><b>Auto camera angle</b> aims the camera at each orbit's centre, worked out from altitude and radius. Leave it on.</span></li>
+      <li><span><b>Auto camera angle</b>, under <a href="#more-settings">More settings</a>, aims the camera at each orbit's centre, worked out from altitude and radius. Leave it on.</span></li>
       <li><span><b>Circle radius.</b> 40&nbsp;m is the default; larger circles mean fewer orbits.</span></li>
       <li><span><b>Circle overlap.</b> 25&nbsp;% is the lowest value tested in published research. Go higher, not lower.</span></li>
       <li><span><b>Waypoints per circle.</b> More points turn the camera more smoothly but use up the waypoint budget faster.</span></li>
@@ -818,7 +818,7 @@ footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line
     <h3>Orbit</h3>
     <p>Orbit circles a single subject, such as a building, a tree or a tower, with the camera facing it the whole way round. It flies several rings stacked on top of each other, so you get the subject from more than one height in one flight.</p>
     <div class="fig wide">
-      <figure class="shot"><img src="img/orbit_draw.webp" width="1920" height="1100" loading="lazy" alt="Drawing an orbit: a dashed circle being dragged out from the centre of a building, with a live readout of r 51 m."></figure>
+      <figure class="shot"><img src="img/orbit_draw.webp" width="1920" height="1100" loading="lazy" alt="Drawing an orbit: a dashed circle being dragged out from the centre of a building, with a live readout of r 43 m."></figure>
       <ol class="steps">
         <li>Choose <b>Orbit</b>.</li>
         <li>Tap the middle of the subject. A 40&nbsp;m circle appears around it.</li>
@@ -848,12 +848,12 @@ footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line
         <li><span><b>Lowest ring</b> height. The other rings are above it; the drone starts on the top one and works down.</span></li>
         <li><span><b>Target GSD</b>, linked to the height as in the other types.</span></li>
         <li><span><b>Drone speed.</b> The grey line says how long one ring takes and how many photos that gives at a 2&nbsp;s Timed Shot.</span></li>
-        <li><span><b>Auto camera angle.</b> On: the camera points at the centre of the orbit from each ring, so the higher rings look down more steeply. Off: you set one angle (65° to start) and it's held for every ring.</span></li>
+        <li><span><b>Auto camera angle</b>, under <a href="#more-settings">More settings</a>. On: the camera points at the centre of the orbit from each ring, so the higher rings look down more steeply. Off: you set one angle (65° to start) and it's held for every ring.</span></li>
         <li><span><b>Circle radius</b>, 5 to 500&nbsp;m. Same as dragging the resize handle.</span></li>
         <li><span><b>Waypoints per circle.</b> More points turn the camera more smoothly round the subject but use more of the waypoint budget.</span></li>
         <li><span><b>Number of rings</b>, 3 by default, up to 20. The green buttons step by 5.</span></li>
         <li><span><b>Vertical distance between rings</b>, 10&nbsp;m by default. The grey line shows the height of the top ring.</span></li>
-        <li><span><b>Upon signal loss.</b> As in the other types.</span></li>
+        <li><span><b>Upon signal loss</b>, under More settings, as in the other types.</span></li>
       </ol>
     </div>
     <div class="note"><span class="tag">How it moves between rings</span><p>Since v1.4 the orbit is flown <b>from the top down</b>. The drone climbs straight up to the top ring's height at the launch point, flies over, and starts there, so it is never low on the way in. It doesn't stop between rings: stopping and speeding up again wastes battery, so when a ring is done it keeps going round and descends on a gentle slope to the next one, then flies that ring level. The descent is spread over just enough of the circle to stay at about 1.5&nbsp;m/s, so the drone holds its speed. With Auto camera angle on, the camera re-aims for the next ring at the start of each descent.</p></div>
@@ -913,7 +913,7 @@ footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line
       <li><span><b>Auto-capture photos.</b> See <a href="#autocapture">below</a>.</span></li>
       <li><span><b>Altitude mode.</b> <i>Take Off</i> flies a fixed height above the launch point. <i>Ground</i> follows the terrain (see below).</span></li>
       <li><span><b>Target altitude</b> in metres. <span class="hint">Higher = faster flights, coarser detail.</span></span></li>
-      <li><span><b>Target GSD.</b> Type the detail you want and the altitude adjusts to match. <span class="hint">2.9&nbsp;cm/px at 80&nbsp;m on a Mini 5 Pro.</span></span></li>
+      <li><span><b>Target GSD.</b> Type the detail you want and the altitude adjusts to match. <span class="hint">2.8&nbsp;cm/px at 80&nbsp;m on a Mini 5 Pro.</span></span></li>
       <li><span><b>Drone speed.</b> The mission flies at exactly this speed. Set the shutter in DJI Fly's camera settings; a fast shutter (1/1000&nbsp;s or quicker) keeps photos sharp. The grey line below it is the Timed Shot interval to set in DJI Fly. <span class="hint">Turns red if you'd need shots faster than every 2&nbsp;s; slow down as it suggests.</span></span></li>
       <li><span><b>Front overlap.</b> 80&nbsp;% for most mapping.</span></li>
       <li><span><b>Side overlap.</b> 70–75&nbsp;%. Higher means more lines.</span></li>
@@ -925,7 +925,7 @@ footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line
   </div>
 
   <div class="fig half wide">
-    <figure class="shot"><img width="640" height="230" src="img/speed_warning.webp" loading="lazy" alt="Drone speed with the red warning: photo every 1.5 s, slow to 6.0 m/s for a 2 s interval."><figcaption><b>①</b> At 60&nbsp;m and 8&nbsp;m/s you'd need a photo every 1.5&nbsp;s, which DJI cameras can't do. The fix is in the message: slow to 6&nbsp;m/s, or fly higher.</figcaption></figure>
+    <figure class="shot"><img width="640" height="230" src="img/speed_warning.webp" loading="lazy" alt="Drone speed with the red warning: photo every 1.6 s, slow to 6.5 m/s for a 2 s interval."><figcaption><b>①</b> At 60&nbsp;m and 8&nbsp;m/s you'd need a photo every 1.6&nbsp;s, which DJI cameras can't do. The fix is in the message: slow to 6.5&nbsp;m/s, or fly higher.</figcaption></figure>
     <figure class="shot"><img width="640" height="720" src="img/camera_menu.webp" loading="lazy" alt="The camera model menu: DJI Air 3S, Mini 5 Pro, Mini 4 Pro, Mavic 4 Pro."><figcaption>Pick your drone from the camera menu. Scroll down for the drones flown with <a href="#liteflyer">Lite Flyer</a>: Mini&nbsp;3, Mini&nbsp;3&nbsp;Pro, Air&nbsp;2, Air&nbsp;2S, Mavic&nbsp;2 Zoom, Mavic&nbsp;2 Pro, Phantom&nbsp;4 and Phantom&nbsp;4&nbsp;Pro.</figcaption></figure>
   </div>
 
@@ -953,9 +953,9 @@ footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line
     <p>Normally you start a <b>Timed Shot</b> in DJI Fly at the start of the mission (the grey line under Drone speed gives the interval). With <b>Auto-capture photos</b> on, Lite Flight puts a photo waypoint at every photo position along each line, the way Litchi does, and DJI Fly takes the photos by itself. You don't need to start a Timed Shot.</p>
     <div class="fig half wide">
       <figure class="shot"><img width="640" height="640" src="img/autocap_panel.webp" loading="lazy" alt="The Camera card with Auto-capture photos on and a red line: plus 106 photo waypoints, 161 in total, over 150, DJI Fly may lag."><figcaption><b>①</b> The <b>Auto-capture photos</b> switch, under Camera model. <b>②</b> How many photo waypoints it adds; red over 150. <b>③</b> The waypoint count in the summary goes up to match.</figcaption></figure>
-      <figure class="shot"><img width="800" height="740" src="img/autocap_dialog.webp" loading="lazy" alt="Dialog: Auto-capture adds waypoints. This mission goes from 55 to 161 waypoints, about 2.9 times."><figcaption>Switching it on shows how many waypoints the mission will have. Tap <b>Keep auto-capture</b> or <b>Turn off</b>.</figcaption></figure>
+      <figure class="shot"><img width="800" height="740" src="img/autocap_dialog.webp" loading="lazy" alt="Dialog: Auto-capture adds waypoints. This mission goes from 42 to 261 waypoints, about 6.2 times."><figcaption>Switching it on shows how many waypoints the mission will have. Tap <b>Keep auto-capture</b> or <b>Turn off</b>.</figcaption></figure>
     </div>
-    <div class="note warn"><span class="tag">More waypoints</span><p>DJI Fly can only take photos by itself at waypoints, so auto-capture often triples the waypoint count. Over about 150, DJI Fly may lag or be slow to load the mission. Split a big site, lower front overlap or fly higher to bring the count down. The switch is remembered for your next mission, and each saved mission keeps its own setting.</p></div>
+    <div class="note warn"><span class="tag">More waypoints</span><p>DJI Fly can only take photos by itself at waypoints, so auto-capture can multiply the waypoint count several times over (six times in the example above). Over about 150, DJI Fly may lag or be slow to load the mission. Split a big site, lower front overlap or fly higher to bring the count down. The switch is remembered for your next mission, and each saved mission keeps its own setting.</p></div>
   </div>
 
   <div class="sub" id="terrain">
@@ -981,7 +981,7 @@ footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line
     <h3>Flight checks</h3>
     <p>Lite Flight checks the whole flight against the terrain it has for the site: the climb at the launch point, the flight out to the first waypoint, the mission itself and the way home. The results show at the bottom of the settings panel, just above <b>Send to DJI Fly…</b>. Terrain comes from the elevation data you downloaded, or from the internet if you're online.</p>
     <div class="fig wide">
-      <figure class="shot"><img src="img/transit_notes.webp" width="2400" height="1000" loading="lazy" alt="An orbit mission with a dashed line from the launch point to the first waypoint, and notes at the bottom of the panel: climbs to 31 m before heading out, raised to clear a hill; set DJI Fly's Return-to-Home altitude to at least 31 m before flying; only 8 m above ground at the lowest point."></figure>
+      <figure class="shot"><img src="img/transit_notes.webp" width="2400" height="1000" loading="lazy" alt="An orbit mission with a dashed line from the launch point to the first waypoint, and notes at the bottom of the panel: climbs to 31 m before heading out, raised to clear a hill; set DJI Fly's Return-to-Home altitude to at least 31 m before flying; only 9 m above ground at the lowest point."></figure>
       <ol class="legend">
         <li><span id="transit"><b>Flight to the first waypoint</b> (dashed). The drone climbs straight up at the launch point, then flies across. Lite Flight sets that climb to the mission's highest waypoint, or higher when the ground on the way rises: at least 30&nbsp;m above the highest ground on the straight line to waypoint 1. When it had to go higher, the note says <i>raised to clear a hill</i>. Without terrain for the site it says it couldn't check.</span></li>
         <li><span id="rth-altitude"><b>Return-to-Home reminder</b>, in red, on every mission. DJI Fly's Return-to-Home altitude isn't part of the mission file, so set it in DJI Fly's safety settings to at least the height given here before you fly. It's worked out to clear the mission and the ground on the way back.</span></li>
@@ -1008,7 +1008,7 @@ footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line
     <p class="lede">From the settings panel, <b>Send to DJI Fly…</b> puts the current mission into a DJI Fly slot in one tap.</p>
   </div>
   <div class="fig wide">
-    <figure class="shot clip"><video src="video/send_djifly.mp4" poster="video/send_djifly.webp" width="1280" height="532" muted loop playsinline preload="none" aria-label="Clip: tapping slot No. 26 and confirming the overwrite; DJI Fly opens moments later."></video></figure>
+    <figure class="shot clip"><video src="video/send_djifly.mp4" poster="video/send_djifly.webp" width="1280" height="532" muted loop playsinline preload="none" aria-label="Clip: tapping the empty slot No. 4; DJI Fly opens moments later."></video></figure>
     <ol class="steps">
       <li>Tap <b>Send to DJI Fly…</b> under the settings.</li>
       <li>Tap a slot. <i>DJI Waypoint Mission No.&nbsp;N</i> is unused; <i>Swap: Mission</i> already holds one of yours and asks before overwriting.</li>
@@ -1070,7 +1070,7 @@ footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line
     <h3>Send several at once</h3>
     <p>From <b>My missions</b>, long-press a mission, tick the others (or tick a whole group), and tap the send arrow.</p>
     <div class="fig wide">
-      <figure class="shot"><img src="img/send_many.webp" width="1920" height="1100" loading="lazy" alt="Send 3 missions to DJI Fly, each mission paired with a slot number."></figure>
+      <figure class="shot"><img src="img/send_many.webp" width="1920" height="1100" loading="lazy" alt="Send 2 missions to DJI Fly, each mission paired with a slot number."></figure>
       <ol class="legend">
         <li><span><b>Status:</b> Shizuku, or DJI Fly Refresher.</span></li>
         <li><span><b>Slots available.</b> You need one per mission. With too few, the line turns red; drop missions with <b>×</b> or make more placeholder missions in DJI Fly.</span></li>
@@ -1182,14 +1182,14 @@ footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line
     </ul>
     <p>To get a file onto the phone, use <b>Save to Downloads</b> on the Export screen of another device, the web planner's <b>Download KMZ</b>, a USB cable or a messaging app.</p>
     <div class="fig wide">
-      <figure class="shot"><img src="img/loaded_plan.webp" width="2400" height="1000" loading="lazy" alt="A mission from the web planner on the settings screen, with the message You're 436 m from the planned launch point and a Launch here button."></figure>
+      <figure class="shot"><img src="img/loaded_plan.webp" width="2400" height="1000" loading="lazy" alt="A mission from the web planner on the settings screen, with the message You're 414 m from the planned launch point and a Launch here button."></figure>
       <ol class="legend">
         <li><span><b>You're far from the planned launch point.</b> When your GPS position is more than 100&nbsp;m from where the plan takes off, Lite Flight says so. Tap <b>Launch here</b> to take off from where you stand, or move the take-off marker yourself.</span></li>
         <li><span><b>The planned launch point.</b></span></li>
       </ol>
     </div>
     <div class="fig wide">
-      <figure class="shot"><img src="img/launch_shift.webp" width="2400" height="1000" loading="lazy" alt="After Launch here: the panel says Launch 7 m higher than planned: waypoints lowered 7 m, and a dashed line runs from the new launch point to the mission."></figure>
+      <figure class="shot"><img src="img/launch_shift.webp" width="2400" height="1000" loading="lazy" alt="After Launch here: the panel says Launch 10 m higher than planned: waypoints lowered 10 m, and a dashed line runs from the new launch point to the mission."></figure>
       <ol class="legend">
         <li><span><b>The height change</b> Lite Flight made for the new launch point (see below).</span></li>
         <li><span><b>The new launch point</b>, with the flight out to the mission dashed.</span></li>
@@ -1227,7 +1227,7 @@ footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line
 
   <div class="sub" id="license-kmz">
     <h3>Licenses and mission files</h3>
-    <p>Anyone can make a mission file, so the license covers bringing them in. While your license or trial is valid, all three ways above work. Once the trial or a tester key has ended, Lite Flight refuses to load ready-to-fly mission KMZ files, from the open-file icon, a QR scan or typed code, or <b>Load KMZ</b> on the Export screen, and asks for a license. The check happens at the moment you load, so a trial that ends while the app is open is caught too. As before, the app itself also locks to the license screen when the trial ends; a full license unlocks everything again. Plain shapes from the <b>KML</b> button aren't affected. See <a href="#license">License &amp; trial</a>.</p>
+    <p>Anyone can make a mission file, so the license covers bringing them in. While your license or trial is valid, all three ways above work. Once the trial or a tester key has ended, Lite Flight refuses to load ready-to-fly mission KMZ files, from the open-file icon, a QR scan or typed code and asks for a license. The check happens at the moment you load, so a trial that ends while the app is open is caught too. As before, the app itself also locks to the license screen when the trial ends; a full license unlocks everything again. Plain shapes from the <b>KML</b> button aren't affected. See <a href="#license">License &amp; trial</a>.</p>
   </div>
 </section>
 
