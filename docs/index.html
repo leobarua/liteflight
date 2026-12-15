@@ -303,7 +303,7 @@ footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line
 <div class="getbar">
   <div class="in">
     <div class="id">
-      <p><b>Lite Flight v1.5</b> <span>· for the DJI RC Pro 2, RC 2 and Android 11+</span></p>
+      <p><b>Lite Flight v1.5.1</b> <span>· for the DJI RC Pro 2, RC 2 and Android 11+</span></p>
       <p class="contact"><span class="c">Inquiries: <a href="mailto:ldbarua@gmail.com">ldbarua@gmail.com</a></span><span class="sep"> · </span><span class="c">or DM on <a href="https://www.facebook.com/leonardo.barua" target="_blank" rel="noopener">Facebook</a></span></p>
     </div>
     <div class="acts">
@@ -331,14 +331,14 @@ footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line
     <li><a href="#rc2">DJI RC 2</a></li>
     <li><a href="#liteflyer">Lite Flyer (older drones)</a></li>
   </ol>
-  <p class="meta">Version 1.5 <span id="dl-wrap" hidden>(downloads: <span id="dl-count"></span>)</span> · captured with Lite Flight 1.5 on a DJI&nbsp;RC&nbsp;Pro&nbsp;2 (Android&nbsp;11). Demo missions are over the UPLB CAFS rice paddies in Los&nbsp;Baños, Laguna. Shizuku and the phone screens were captured on a Samsung Galaxy&nbsp;A73.</p>
+  <p class="meta">Version 1.5.1 <span id="dl-wrap" hidden>(downloads: <span id="dl-count"></span>)</span> · captured with Lite Flight 1.5 on a DJI&nbsp;RC&nbsp;Pro&nbsp;2 (Android&nbsp;11). Demo missions are over the UPLB CAFS rice paddies in Los&nbsp;Baños, Laguna. Shizuku and the phone screens were captured on a Samsung Galaxy&nbsp;A73.</p>
 </nav>
 
 <main>
 
 <header class="hero">
   <div>
-    <p class="eyebrow">Field manual · v1.5</p>
+    <p class="eyebrow">Field manual · v1.5.1</p>
     <h1>Plan mapping flights <em>offline</em>, fly them in DJI&nbsp;Fly.</h1>
     <p class="lede">Lite Flight lets you draw aerial-imaging waypoint missions on saved satellite imagery and drop them straight into DJI Fly's waypoint list. It works even off-grid.</p>
     <div class="strip">
@@ -749,10 +749,10 @@ footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line
       <figure class="shot"><img src="img/config_corridor_map.webp" width="1920" height="1100" loading="lazy" alt="A four-line corridor mission along the farm road."></figure>
       <figure class="shot"><img width="690" height="230" src="img/panel_corridor.webp" loading="lazy" alt="The Corridor settings card with Number of lines highlighted."><figcaption><b>①</b> Number of lines: more lines make a wider strip. The spacing comes from <i>Side overlap</i>.</figcaption></figure>
     </div>
-    <p id="corridor-single"><b>One line.</b> Set <b>Number of lines</b> to 1 to fly straight along your path, for a road, a pipeline or a fence. Side overlap is hidden, since there's nothing to overlap. The drone ends at the far end of the path. Switch on <b>Fly back along the line</b> to have it fly the same line back towards the start.</p>
+    <p id="corridor-single"><b>One line.</b> Set <b>Number of lines</b> to 1 to fly straight along your path, for a road, a pipeline or a fence. Side overlap is hidden, since there's nothing to overlap. The drone starts at the far end and finishes near the launch point. With <b>Start near take-off</b> on (see <a href="#more-settings">More settings</a>), it flies the other way. Switch on <b>Fly back along the line</b> to have it fly the same line back towards the start.</p>
     <div class="fig half wide">
       <figure class="shot"><img src="img/corridor_single.webp" width="1920" height="1100" loading="lazy" alt="A one-line corridor along the farm road, with the Corridor card showing 1 line and the Fly back along the line switch."></figure>
-      <div class="note warn"><span class="tag">Ending far from home</span><p>With 1 line, or any odd number of lines, the last line ends at the far end of the path, away from the launch point. The panel says so. Set DJI Fly's Return-to-Home altitude to the height Lite Flight gives before you fly (see <a href="#rth-altitude">Return-to-Home reminder</a>).</p></div>
+      <div class="note warn"><span class="tag">Ending far from home</span><p>With <b>Start near take-off</b> on and an odd number of lines, the last line ends at the far end of the path, away from the launch point. The panel says so. Set DJI Fly's Return-to-Home altitude to the height Lite Flight gives before you fly (see <a href="#rth-altitude">Return-to-Home reminder</a>).</p></div>
     </div>
   </div>
 
@@ -933,8 +933,9 @@ footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line
     <h3>More settings</h3>
     <p>Settings that most flights leave alone are folded under <b>More settings</b> near the bottom of the panel. Tap it to open them.</p>
     <div class="fig half wide">
-      <figure class="shot"><img src="img/panel_more.webp" width="690" height="700" loading="lazy" alt="More settings opened: Grid orientation, Camera angle and Upon signal loss."></figure>
+      <figure class="shot"><img src="img/panel_more.webp" width="690" height="885" loading="lazy" alt="More settings opened: Start point, Grid orientation, Camera angle and Upon signal loss."></figure>
       <ol class="legend">
+        <li><span><b>Start near take-off.</b> Off: the mission starts on the far side and finishes near the launch point, where the battery is lowest. On: it starts at the end nearest the launch point and works outward. Orbit and Facade have their own order. Missions saved before v1.5.1 keep the order they had.</span></li>
         <li><span><b>Grid orientation.</b> Auto picks the line direction from the boundary. Switch it off to set your own angle.</span></li>
         <li><span><b>Camera angle</b> in degrees below the horizon. 90 is straight down; 75 cuts the “bowl” error in 3D models.</span></li>
         <li><span><b>Upon signal loss.</b> Off: the drone stops the mission and does what DJI Fly is set to do when the signal is lost (usually return home). On: it finishes the mission first.</span></li>
@@ -969,6 +970,7 @@ footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line
         <li><span><b>TERR</b> shows the elevation shading under your mission.</span></li>
       </ol>
     </div>
+    <p id="steep-slopes"><b>Steep slopes.</b> Where the ground rises or falls faster than the drone can climb or descend, Lite Flight slows it down for that stretch, so it keeps the height you set. The flight time includes this, so steep sites take longer. Very steep ground, such as a cliff, can still be too much, so check the route before you fly.</p>
     <div class="note warn"><span class="tag">Needs elevation data</span><p>If there's no saved elevation for the site, the app downloads it when you pick Ground, which needs internet. Tick <b>Include elevation data</b> when you save the imagery at home.</p></div>
     <p id="no-terrain"><b>No terrain for the site.</b> In <i>Ground</i> mode, Lite Flight never quietly falls back to <i>Take Off</i>. If it can't get the elevation, it draws no lines and says <i>No terrain here, so no lines above ground.</i> Go online, download the area with elevation, or tap <b>Fly above take-off instead</b> to switch to <i>Take Off</i> mode yourself. Heights then follow the launch point, not the ground, so check for hills.</p>
     <div class="fig half wide">
@@ -1318,7 +1320,7 @@ footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line
         <li>A <b>microSD card</b>. It gets formatted, so copy off anything on it first.</li>
         <li>A computer or phone that can copy files onto the card.</li>
         <li><b>FreeFCC's helper apps:</b> <a href="https://freefcc.pages.dev/downloads/freefcc-helpers.zip"><code>freefcc-helpers.zip</code></a>.</li>
-        <li><code>LiteFlight_v1.5.apk</code> and <code>DJI-Fly-Refresher-v1.1.apk</code> from the <a href="https://github.com/leobarua/liteflight/releases/latest">download page</a>.</li>
+        <li><code>LiteFlight_v1.5.1.apk</code> and <code>DJI-Fly-Refresher-v1.1.apk</code> from the <a href="https://github.com/leobarua/liteflight/releases/latest">download page</a>.</li>
       </ul>
     </div>
   </div>
@@ -1362,7 +1364,7 @@ footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line
     <ol class="steps">
       <li>Take the card out and put it in your computer (or a card reader).</li>
       <li>Extract <code>freefcc-helpers.zip</code>.</li>
-      <li>Copy <code>LiteFlight_v1.5.apk</code> and <code>DJI-Fly-Refresher-v1.1.apk</code> into the extracted folder.</li>
+      <li>Copy <code>LiteFlight_v1.5.1.apk</code> and <code>DJI-Fly-Refresher-v1.1.apk</code> into the extracted folder.</li>
       <li>Copy that whole folder onto the card, then put the card back into the RC&nbsp;2.</li>
     </ol>
   </div>
@@ -1413,7 +1415,7 @@ footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid var(--line
       <ol class="steps">
         <li>Swipe to open <b>ATV Launcher</b>, then open <b>Files</b> <span class="mono">①</span>.</li>
         <li>Go to your folder on the card.</li>
-        <li>Tap <code>LiteFlight_v1.5.apk</code> and install it.</li>
+        <li>Tap <code>LiteFlight_v1.5.1.apk</code> and install it.</li>
         <li>Tap <code>DJI-Fly-Refresher-v1.1.apk</code> and install it.</li>
         <li><b>Lite Flight</b> <span class="mono">②</span> and <b>DJI Fly Refresher</b> <span class="mono">③</span> now sit in the launcher next to <b>DJI Fly</b> <span class="mono">④</span>.</li>
       </ol>
