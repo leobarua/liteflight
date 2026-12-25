@@ -8,21 +8,21 @@ Lite Flight lets you draw aerial-imaging waypoint missions on saved satellite im
 
 ## Download
 
-Get the latest APK from the [Releases page](https://github.com/leobarua/liteflight/releases/latest).
+Get the latest APK from **<https://flight.litegeolab.com/download/>**. Past versions are on the [Releases page](https://github.com/leobarua/liteflight/releases).
 
 New installs run as a 14-day trial. To get a license, email the device code shown in the app to LeoBar.
 
 ## Manual
 
-Read the illustrated user manual at **<https://leobarua.github.io/liteflight/>** (source in [`docs/`](docs/)). It covers offline imagery, the five mission types (Area, Corridor, Circle, Quick and Orbit), mission settings including auto-capture and the flight checks, importing KML/KMZ files and loading mission plans, Shizuku setup, and sending missions to DJI Fly or Lite Flyer. The Lite Flyer manual is at **<https://leobarua.github.io/liteflight/liteflyer/>**.
+Read the illustrated user manual at **<https://flight.litegeolab.com/manual/>**. It covers offline imagery, the five mission types (Area, Corridor, Circle, Quick and Orbit), mission settings including auto-capture and the flight checks, importing KML/KMZ files and loading mission plans, Shizuku setup, and sending missions to DJI Fly or Lite Flyer. The Lite Flyer manual is at **<https://flight.litegeolab.com/manual/liteflyer/>**.
 
-A companion browser-based flight planner is now live at **<https://liteflight-planner.pages.dev/>** to create flight plans with, and deploy wirelessly onto you device. For smart phones, just scan the QR code generated for the flight plan, or for DJI RC models, enter the short code to load the flight. The browser-based manual is available at **<https://leobarua.github.io/liteflight/planner/>**
+A companion browser-based flight planner is now live at **<https://liteflight-planner.pages.dev/>** to create flight plans with, and deploy wirelessly onto you device. For smart phones, just scan the QR code generated for the flight plan, or for DJI RC models, enter the short code to load the flight. The browser-based manual is available at **<https://flight.litegeolab.com/manual/planner/>**
 
 ## Lite Flyer (limited release)
 
 Lite Flyer is Lite Flight's companion app for older DJI drones that DJI Fly can't fly waypoint missions on. Lite Flight sends the mission across with one tap and Lite Flyer flies it and takes the photos.
 
-Lite Flyer runs on a DJI SDK key that allows only a few devices, so it isn't on the Releases page. **At most 15 people will get access.** Requests are evaluated and access isn't guaranteed. To request it, email ldbarua@gmail.com or send a Facebook DM (https://www.facebook.com/leonardo.barua) with:
+Lite Flyer runs on a DJI SDK key that allows only a few devices, so it isn't on the download page. **At most 15 people will get access.** Requests are evaluated and access isn't guaranteed. To request it, email ldbarua@gmail.com or send a Facebook DM (https://www.facebook.com/leonardo.barua) with:
 
 - Full name
 - Affiliation
@@ -36,3 +36,7 @@ Optional companion for DJI RCs (RC Pro 2, original RC Pro, RC 2). It refreshes D
 ## Shizuku
 
 Shizuku is optional. It lets Lite Flight refresh DJI Fly after sending a mission, and on Android 13+ it's needed to send at all. Get the latest Shizuku from its GitHub releases page: <https://github.com/RikkaApps/Shizuku/releases>. Shizuku is open-source software by RikkaApps, licensed under Apache 2.0.
+
+---
+
+The pages in `docs/` only forward old links to flight.litegeolab.com.
